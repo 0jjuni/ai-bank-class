@@ -2,107 +2,103 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>설치 안내 | AI 활용, 한 걸음 더</title>
-<meta name="description" content="Codex나 Claude 중 하나를 설치하고, 추천 스킬 9개와 ElevenLabs 음성 만들기까지 따라 할 수 있습니다."><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="AI 활용, 한 걸음 더"><meta property="og:title" content="AI 앱 설치하고 스킬 추가하기"><meta property="og:description" content="Codex나 Claude 중 하나를 설치하고, 추천 스킬 9개와 ElevenLabs 음성 만들기까지 따라 할 수 있습니다."><meta property="og:url" content="https://0jjuni.github.io/ai-bank-class/setup/"><meta property="og:image" content="https://0jjuni.github.io/ai-bank-class/assets/og-setup.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AI 앱 설치하고 스킬 추가하기 안내"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f5f4ef">
+<title>AI 앱에 스킬 붙이기 | AI 활용, 한 걸음 더</title>
+<meta name="description" content="Codex나 Claude를 설치하고, im-not-ai와 find-skills부터 차례로 따라 할 수 있습니다."><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="AI 활용, 한 걸음 더"><meta property="og:title" content="AI 앱에 스킬 붙이기"><meta property="og:description" content="Codex나 Claude를 설치하고, im-not-ai와 find-skills부터 차례로 따라 할 수 있습니다."><meta property="og:url" content="https://0jjuni.github.io/ai-bank-class/setup/"><meta property="og:image" content="https://0jjuni.github.io/ai-bank-class/assets/og-setup.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AI 앱에 스킬 붙이기 안내"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/SUIT-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
-<link rel="stylesheet" href="setup.css?v=20261103a">
+<link rel="stylesheet" href="setup.css?v=20261201c">
 </head>
 <body>
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <span class="brand">AI 활용, 한 걸음 더</span>
-    <nav aria-label="페이지 안 이동">
-      <a href="#pick">앱 설치</a>
-      <a href="#skills">스킬 설치</a>
-      <a href="#voice">음성 만들기</a>
-    </nav>
+    <a class="brand" href="#top">AI 활용, 한 걸음 더</a>
+    <span class="where" id="where" aria-live="polite">시작</span>
   </div>
+  <div class="bar" aria-hidden="true"><span id="bar-fill"></span></div>
 </header>
 
-<main>
+<main id="top">
   <section class="hero wrap" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <h1 id="hero-title">AI 앱 설치하고<br>스킬 추가하기</h1>
-      <p class="lead">수업에서 본 내용을 직접 해 보고 싶을 때 참고하세요. Codex와 Claude 중 하나만 있으면 됩니다.</p>
-      <a class="btn btn-primary" href="#pick">앱 고르기</a>
-    </div>
+    <h1 id="hero-title">AI 앱에<br>스킬 붙이기</h1>
+    <p class="lead">영상에서 본 그대로, 위에서부터 차례로 따라 하면 됩니다.</p>
 
-    <aside class="checklist" aria-labelledby="check-title">
-      <div class="checklist-head">
-        <h2 id="check-title">따라 하기</h2>
-        <span class="check-count" id="check-count" aria-live="polite">0 / 3</span>
+    <ol class="route" aria-label="전체 순서">
+      <li><a href="#s1"><b>1</b><span>쓸 앱 고르기</span></a></li>
+      <li><a href="#s2"><b>2</b><span>앱 설치하고 폴더 열기</span></a></li>
+      <li><a href="#s3"><b>3</b><span>첫 스킬 im-not-ai</span></a></li>
+      <li><a href="#s4"><b>4</b><span>find-skills로 더 찾기</span></a></li>
+    </ol>
+
+    <div class="pc-note is-mobile-only" id="pc-note">
+      <i class="ph ph-desktop" aria-hidden="true"></i>
+      <div>
+        <strong>설치는 PC에서 합니다.</strong>
+        <p>휴대폰으로 보고 있다면 이 페이지를 PC로 보내 두세요. 요청문을 복사해 붙여 넣기 편합니다.</p>
+        <button class="btn btn-ghost btn-sm" type="button" id="send-pc"><i class="ph ph-share-network" aria-hidden="true"></i>PC로 보내기</button>
       </div>
-      <ol class="check-items">
-        <li><label><input type="checkbox" data-step="install"><span>앱 설치</span></label><a href="#install">보기</a></li>
-        <li><label><input type="checkbox" data-step="login"><span>로그인하고 폴더 열기</span></label><a href="#install">보기</a></li>
-        <li><label><input type="checkbox" data-step="skill"><span>스킬 추가</span></label><a href="#skills">보기</a></li>
-      </ol>
-      <p class="check-note">체크한 내용은 이 브라우저에만 남습니다.</p>
-    </aside>
+    </div>
   </section>
 
-  <section id="pick" class="pick wrap" aria-labelledby="pick-title">
-    <h2 id="pick-title" class="section-title">어느 쪽을 설치할까요</h2>
-    <p class="section-lead">이미 유료로 쓰고 있는 쪽을 고르면 됩니다.</p>
+  <!-- 1단계 -->
+  <section id="s1" class="step wrap" data-step="1" data-label="1 / 4 앱 고르기" aria-labelledby="s1-title">
+    <p class="step-no">1단계</p>
+    <h2 id="s1-title">지금 어떤 AI를 쓰고 있나요?</h2>
+    <p class="step-lead">고르면 그 앱의 설치 방법만 남습니다.</p>
 
-    <ul class="guide">
-      <li><span>ChatGPT 유료 계정이 있다</span><strong>Codex</strong></li>
-      <li><span>Claude Pro 이상 계정이 있다</span><strong>Claude</strong></li>
-      <li><span>둘 다 있다</span><strong>손에 익은 쪽</strong></li>
-      <li><span>둘 다 없다</span><strong>무료 ChatGPT 계정으로 Codex</strong></li>
-    </ul>
-
-    <div class="choices" role="radiogroup" aria-label="설치할 앱">
-      <button class="choice" type="button" role="radio" aria-checked="false" data-choose="codex">
-        <img src="../assets/openai.svg" alt="" width="32" height="32">
-        <span class="choice-name">Codex</span>
-        <span class="choice-note">ChatGPT 계정으로 씁니다. 무료 계정도 됩니다.</span>
+    <div class="answers" role="radiogroup" aria-label="지금 쓰는 AI">
+      <button class="answer" type="button" role="radio" aria-checked="false" data-pick="codex" data-why="paid">
+        <img src="../assets/openai.svg" alt="" width="28" height="28">
+        <span><strong>ChatGPT 유료</strong><small>Codex로 시작</small></span>
       </button>
-      <button class="choice" type="button" role="radio" aria-checked="false" data-choose="claude">
-        <img src="../assets/claude.svg" alt="" width="32" height="32">
-        <span class="choice-name">Claude</span>
-        <span class="choice-note">Pro 이상 요금제가 있어야 합니다.</span>
+      <button class="answer" type="button" role="radio" aria-checked="false" data-pick="claude">
+        <img src="../assets/claude.svg" alt="" width="28" height="28">
+        <span><strong>Claude 유료 (Pro 이상)</strong><small>Claude로 시작</small></span>
+      </button>
+      <button class="answer" type="button" role="radio" aria-checked="false" data-pick="codex" data-why="free">
+        <i class="ph ph-question" aria-hidden="true"></i>
+        <span><strong>둘 다 안 써요</strong><small>무료 ChatGPT 계정으로 Codex</small></span>
       </button>
     </div>
-    <p class="free-note"><i class="ph ph-info" aria-hidden="true"></i>ChatGPT 무료 요금제의 Codex는 가벼운 작업용입니다. 사용 한도가 공개돼 있지 않아 실습 중에 다 쓸 수도 있습니다.</p>
+    <p class="hint">둘 다 유료로 쓴다면 손에 익은 쪽을 고르세요.</p>
+
+    <div class="picked" id="picked" hidden>
+      <p id="picked-text"></p>
+      <p class="free-note" id="free-note" hidden><i class="ph ph-info" aria-hidden="true"></i>무료 요금제는 쓸 수 있는 양이 적어서 따라 하다가 한도에 닿을 수 있습니다.</p>
+      <a class="btn btn-primary btn-next" href="#s2">2단계로<i class="ph ph-arrow-down" aria-hidden="true"></i></a>
+    </div>
   </section>
 
-  <section id="install" class="install wrap" aria-labelledby="install-title">
-    <h2 id="install-title" class="section-title">설치하기</h2>
-    <p class="section-lead pick-hint">위에서 앱을 고르면 하나만 남습니다. Windows 기준이며 관리자 권한이 필요한 PC라면 전산 담당자에게 먼저 확인하세요.</p>
+  <!-- 2단계 -->
+  <section id="s2" class="step wrap" data-step="2" data-label="2 / 4 앱 설치" aria-labelledby="s2-title">
+    <p class="step-no">2단계</p>
+    <h2 id="s2-title">앱 설치하고 폴더 열기</h2>
+    <p class="step-lead need-pick">1단계에서 앱을 고르면 여기에 설치 방법이 나옵니다.</p>
+    <p class="step-lead has-pick">Windows 기준입니다. 회사 PC라 설치가 막혀 있으면 전산 담당자에게 먼저 물어보세요.</p>
 
-    <article class="app" data-app-only="codex" aria-labelledby="codex-title">
-      <div class="app-head">
-        <div class="app-mark"><img src="../assets/openai.svg" alt="" width="28" height="28"></div>
-        <h3 id="codex-title">Codex</h3>
-      </div>
-      <ol class="app-steps">
+    <article class="app" data-app-only="codex" aria-label="Codex 설치">
+      <div class="app-head"><img src="../assets/openai.svg" alt="" width="24" height="24"><h3>Codex</h3><button class="switch" type="button" data-pick="claude">Claude로 바꾸기</button></div>
+      <ol class="todo">
         <li>
           <h4>앱 받기</h4>
-          <p>Codex는 ChatGPT 데스크톱 앱 안에 있습니다. 아래 버튼으로 앱을 받아 설치합니다.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://openai.com/codex/" target="_blank" rel="noopener">Codex 받기<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
-            <a class="btn btn-ghost" href="https://learn.chatgpt.com/docs/pricing" target="_blank" rel="noopener">요금제별 안내</a>
-          </div>
+          <p>Codex는 ChatGPT 데스크톱 앱 안에 있습니다.</p>
+          <a class="btn btn-primary" href="https://openai.com/codex/" target="_blank" rel="noopener">Codex 받기<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
         </li>
         <li>
           <h4>로그인하고 Codex로 바꾸기</h4>
-          <p>ChatGPT 계정으로 로그인합니다. 왼쪽 위 <strong>ChatGPT</strong> 글자를 누르면 목록이 열리고 여기서 <strong>Codex</strong>를 고르면 됩니다.</p>
+          <p>ChatGPT 계정으로 로그인한 다음, 왼쪽 위 <strong>ChatGPT</strong> 글자를 눌러 목록에서 <strong>Codex</strong>를 고릅니다.</p>
           <figure class="ui-fig">
             <div class="ui-frame ui-light" role="img" aria-label="ChatGPT 앱 왼쪽 위의 ChatGPT 글자를 누르면 ChatGPT와 Codex가 있는 목록이 열리고, Codex를 고르는 모습">
               <div class="ui-rail">
                 <span class="is-on"><i class="ph ph-house-simple"></i></span>
                 <span><i class="ph ph-cube"></i></span>
                 <span><i class="ph ph-clock"></i></span>
-                <span><i class="ph ph-books"></i></span>
               </div>
               <div class="ui-main">
                 <div class="ui-top">
                   <span class="ui-switch ui-hl">ChatGPT<i class="ph ph-caret-down"></i><b class="ui-badge">1</b></span>
-                  <span class="ui-icons"><i class="ph ph-bell"></i><i class="ph ph-magnifying-glass"></i></span>
                 </div>
                 <div class="ui-menu">
                   <div class="ui-opt"><strong>ChatGPT</strong><small>만들고, 배우고, 탐색하세요</small></div>
@@ -110,51 +106,32 @@
                 </div>
               </div>
             </div>
-            <figcaption>① 왼쪽 위 ChatGPT를 누르고 ② 목록에서 Codex를 고릅니다. 실제 화면과 조금 다를 수 있습니다.</figcaption>
+            <figcaption>실제 화면과 조금 다를 수 있습니다.</figcaption>
           </figure>
         </li>
         <li>
           <h4>작업할 폴더 고르기</h4>
-          <p>Codex 화면에서 작업할 폴더를 고릅니다.</p>
-          <p class="done-when"><i class="ph ph-check-circle" aria-hidden="true"></i>"이 폴더에 뭐가 있어?"라고 물었을 때 답이 오면 준비가 끝난 것입니다.</p>
+          <p>바탕화면에 빈 폴더를 하나 만들고 Codex 화면에서 그 폴더를 고릅니다.</p>
         </li>
       </ol>
-      <details class="more more-off">
-        <summary>터미널에서 쓰고 싶다면 <span class="off-tag">오늘은 안 씀</span></summary>
-        <p>PowerShell에 붙여 넣으면 터미널용 Codex가 설치됩니다. 설치 후 <code>codex</code>를 입력하면 시작합니다.</p>
-        <div class="code">
-          <pre><code>powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"</code></pre>
-          <button class="copy" type="button" data-copy-prev>복사</button>
-        </div>
-      </details>
     </article>
 
-    <article class="app" data-app-only="claude" aria-labelledby="claude-title">
-      <div class="app-head">
-        <div class="app-mark"><img src="../assets/claude.svg" alt="" width="28" height="28"></div>
-        <h3 id="claude-title">Claude</h3>
-      </div>
-      <ol class="app-steps">
+    <article class="app" data-app-only="claude" aria-label="Claude 설치">
+      <div class="app-head"><img src="../assets/claude.svg" alt="" width="24" height="24"><h3>Claude</h3><button class="switch" type="button" data-pick="codex">Codex로 바꾸기</button></div>
+      <ol class="todo">
         <li>
-          <h4>앱 받기</h4>
-          <p>Claude 데스크톱 앱을 받아 설치합니다. 폴더를 열고 파일을 고치는 작업은 앱의 Code 탭에서 합니다.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://claude.com/download" target="_blank" rel="noopener">Claude 받기<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
-            <a class="btn btn-ghost" href="https://code.claude.com/docs/en/desktop-quickstart" target="_blank" rel="noopener">공식 안내</a>
-          </div>
-        </li>
-        <li>
-          <h4>로그인하기</h4>
-          <p>시작 메뉴에서 Claude를 열고 Pro 이상 요금제 계정으로 로그인합니다.</p>
+          <h4>앱 받고 로그인하기</h4>
+          <p>Claude 데스크톱 앱을 설치하고 Pro 이상 요금제 계정으로 로그인합니다.</p>
+          <a class="btn btn-primary" href="https://claude.com/download" target="_blank" rel="noopener">Claude 받기<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
         </li>
         <li>
           <h4>Code 탭 열기</h4>
-          <p>왼쪽 사이드바 맨 위 줄 오른쪽 끝의 <strong>&lt;/&gt;</strong> 아이콘이 <strong>Code</strong> 탭입니다. 마우스를 올리면 이름이 보입니다.</p>
+          <p>왼쪽 사이드바 맨 위 줄 오른쪽 끝의 <strong>&lt;/&gt;</strong> 아이콘이 <strong>Code</strong> 탭입니다.</p>
           <figure class="ui-fig">
             <div class="ui-frame ui-dark" role="img" aria-label="Claude 앱 왼쪽 사이드바 맨 위 줄 오른쪽 끝에 있는 꺾쇠 모양 Code 아이콘을 누르는 모습">
               <div class="ui-side">
                 <div class="ui-iconrow">
-                  <i class="ph ph-list"></i><i class="ph ph-sidebar-simple"></i><i class="ph ph-caret-left"></i><i class="ph ph-caret-right"></i>
+                  <i class="ph ph-list"></i><i class="ph ph-sidebar-simple"></i>
                   <span class="ui-gap"></span>
                   <i class="ph ph-chat-circle-dots"></i>
                   <span class="ui-code ui-hl"><i class="ph ph-code"></i><b class="ui-badge">1</b><em class="ui-tip">Code</em></span>
@@ -162,103 +139,140 @@
                 <ul class="ui-nav">
                   <li><i class="ph ph-plus"></i>새로 만들기</li>
                   <li><i class="ph ph-magnifying-glass"></i>검색</li>
-                  <li><i class="ph ph-copy"></i>아티팩트</li>
-                  <li><i class="ph ph-briefcase"></i>사용자 지정</li>
                 </ul>
               </div>
             </div>
-            <figcaption>① 맨 위 줄 오른쪽 끝 &lt;/&gt; 아이콘을 누릅니다. 실제 화면과 조금 다를 수 있습니다.</figcaption>
+            <figcaption>요금제를 올리라는 안내가 뜨면 무료 계정입니다. Code 탭은 Pro 이상에서 열립니다.</figcaption>
           </figure>
-          <p class="sub-note">요금제를 올리라는 안내가 뜬다면 무료 계정이라는 뜻입니다. Code 탭은 Pro 이상에서만 열립니다.</p>
         </li>
         <li>
           <h4>작업할 폴더 고르기</h4>
-          <p>입력창 바로 아래 줄을 봅니다. 첫 번째 칸을 눌러 <strong>Local</strong> 아래 맨 위 항목을 고르고, 옆 칸에서 <strong>Open folder…</strong>를 눌러 작업할 폴더를 선택합니다.</p>
-          <p class="sub-note">같은 줄의 권한 설정을 <strong>Manual</strong>로 두면 Claude가 파일을 고치거나 명령을 실행하기 전에 매번 물어봅니다. 처음 쓸 때는 Manual로 두는 편이 마음 편합니다.</p>
-          <p class="done-when"><i class="ph ph-check-circle" aria-hidden="true"></i>"이 폴더에 뭐가 있어?"라고 물었을 때 답이 오면 준비가 끝난 것입니다.</p>
+          <p>바탕화면에 빈 폴더를 하나 만듭니다. 입력창 아래 줄 첫 칸에서 <strong>Local</strong>을 고르고, 옆 칸 <strong>Open folder…</strong>로 그 폴더를 엽니다.</p>
+          <p class="sub">같은 줄 권한 설정을 <strong>Manual</strong>로 두면 파일을 고치기 전에 매번 물어봅니다. 처음에는 이쪽이 마음 편합니다.</p>
         </li>
       </ol>
-      <details class="more more-off">
-        <summary>터미널에서 쓰고 싶다면 <span class="off-tag">오늘은 안 씀</span></summary>
-        <p>PowerShell에 붙여 넣으면 Claude Code가 설치됩니다. 새 창을 열고 <code>claude</code>를 입력하면 브라우저 로그인으로 이어집니다.</p>
-        <div class="code">
-          <pre><code>irm https://claude.ai/install.ps1 | iex</code></pre>
-          <button class="copy" type="button" data-copy-prev>복사</button>
-        </div>
-      </details>
     </article>
-  </section>
 
-  <section id="skills" class="skills" aria-labelledby="skills-title">
-    <div class="wrap">
-      <h2 id="skills-title" class="section-title">스킬 설치</h2>
-      <p class="section-lead">스킬은 AI에게 일하는 방법을 적어 둔 폴더입니다. 오늘은 AI에게 설치를 맡기는 방법으로 배웁니다.</p>
-
-      <div class="methods">
-        <article class="method method-main">
-          <h3>AI에게 설치를 맡기기</h3>
-          <p>앱 입력창에 스킬의 GitHub 링크와 함께 아래처럼 보냅니다. 설치가 끝나면 앱을 껐다 켜야 목록에 보이는 경우가 있습니다.</p>
-          <div class="code code-request">
-            <pre><code>이 GitHub 링크의 스킬을 설치하고, 사용 방법을 알려줘.
-https://github.com/...</code></pre>
-          </div>
-        </article>
-        <article class="method method-off" aria-label="폴더에 직접 넣기, 오늘 수업에서는 쓰지 않음">
-          <h3>폴더에 직접 넣기 <span class="off-tag">오늘은 안 씀</span></h3>
-          <p>GitHub에서 받은 스킬 폴더를 아래 위치에 넣습니다. 폴더 안에 <code>SKILL.md</code> 파일이 있어야 합니다.</p>
-          <dl class="paths">
-            <div data-app-only="codex"><dt>Codex</dt><dd><code>C:\Users\내이름\.codex\skills</code></dd></div>
-            <div data-app-only="claude"><dt>Claude</dt><dd><code>C:\Users\내이름\.claude\skills</code></dd></div>
-          </dl>
-        </article>
-      </div>
-
-      <div class="skill-head">
-        <h3 class="skill-list-title">추천 스킬</h3>
-        <div class="filters" role="group" aria-label="용도로 거르기" id="filters"></div>
-      </div>
-      <ul class="skill-list" id="skill-list" aria-live="polite"></ul>
-      <p class="skill-empty" id="skill-empty" hidden>이 용도의 스킬은 아직 없습니다.</p>
-
-      <p class="caution"><i class="ph ph-warning-circle" aria-hidden="true"></i>스킬은 남이 만든 지시문입니다. 설치 전에 GitHub 페이지에서 만든 사람과 설명을 한 번 읽어 보고 업무 PC에서는 회사 보안 규정을 먼저 따르세요.</p>
+    <div class="check has-pick">
+      <p class="check-title"><i class="ph ph-check-circle" aria-hidden="true"></i>잘 됐는지 확인</p>
+      <p>입력창에 이렇게 보내서 답이 오면 준비가 끝났습니다.</p>
+      <div class="req"><p class="req-text">이 폴더에 뭐가 있어?</p><button class="copy" type="button" data-copy-prev-text>복사</button></div>
+      <a class="btn btn-primary btn-next" href="#s3">3단계로<i class="ph ph-arrow-down" aria-hidden="true"></i></a>
     </div>
   </section>
 
-  <section id="voice" class="voice wrap" aria-labelledby="voice-title">
-    <div class="voice-intro">
-      <img src="https://cdn.simpleicons.org/elevenlabs/1d4438" alt="" width="36" height="36">
-      <h2 id="voice-title" class="section-title">ElevenLabs로 대본 읽히기</h2>
-      <p>글을 넣으면 사람 목소리로 읽어 주는 AI 음성 서비스입니다. 수업에서 본 커버드콜 설명 영상의 목소리도 ElevenLabs로 만들었습니다. 스킬이 아니라 웹사이트라서 따로 설치할 것은 없습니다.</p>
-      <a class="btn btn-primary" href="https://elevenlabs.io" target="_blank" rel="noopener">ElevenLabs 열기<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
-      <ul class="voice-notes">
-        <li>무료 요금제는 한 달에 10,000크레딧을 줍니다. 한 글자에 1크레딧이라 대략 1만 자를 읽힐 수 있습니다.</li>
-        <li>무료 요금제에는 상업용 라이선스가 없습니다. 고객에게 나가는 자료에 쓰려면 유료 요금제가 필요합니다. 회사 규정도 먼저 확인하세요.</li>
-        <li>같은 설정이어도 만들 때마다 조금씩 다르게 읽습니다. 몇 번 만들어 보고 마음에 드는 것을 고르세요.</li>
-      </ul>
-    </div>
-    <ol class="voice-steps">
+  <!-- 3단계 -->
+  <section id="s3" class="step wrap" data-step="3" data-label="3 / 4 im-not-ai" aria-labelledby="s3-title">
+    <p class="step-no">3단계</p>
+    <h2 id="s3-title">첫 스킬, im-not-ai</h2>
+    <p class="step-lead">AI가 쓴 글에서 티 나는 표현을 고쳐 주는 스킬입니다. 설치도 사용도 말로 부탁하면 됩니다.</p>
+
+    <ol class="todo">
       <li>
-        <h3>가입하고 Text to Speech 열기</h3>
-        <p>elevenlabs.io에서 가입하고 로그인한 다음, 왼쪽 메뉴에서 <strong>Text to Speech</strong>를 누릅니다.</p>
+        <h4>설치 부탁하기</h4>
+        <p>아래 요청을 복사해 앱 입력창에 붙여 넣고 보냅니다.</p>
+        <div class="req"><p class="req-text">이 GitHub 링크의 스킬을 설치하고, 사용 방법을 알려줘.
+https://github.com/epoko77-ai/im-not-ai</p><button class="copy" type="button" data-copy-prev-text>복사</button></div>
+        <p class="sub">설치가 끝났다는 답이 오면 앱을 껐다 켭니다. 그래야 스킬이 목록에 보이는 경우가 있습니다.</p>
       </li>
       <li>
-        <h3>대본 붙여 넣기</h3>
-        <p>입력창에 대본을 붙여 넣습니다. 숫자와 기호는 "3%"보다 "3퍼센트"처럼 풀어 쓰면 덜 틀리게 읽습니다.</p>
+        <h4>글 넣고 고쳐 달라고 하기</h4>
+        <p>고칠 글을 붙여 넣고 한 줄을 덧붙입니다. 연습할 글이 없으면 영상에 나온 송년회 후기를 쓰세요.</p>
+        <div class="req"><p class="req-text">이 글에서 AI 티 나는 부분만 고쳐 줘.</p><button class="copy" type="button" data-copy-prev-text>복사</button></div>
+        <button class="btn btn-ghost btn-sm" type="button" data-copy-sample><i class="ph ph-copy" aria-hidden="true"></i>요청 + 연습용 글 한 번에 복사</button>
+        <details class="sample"><summary>연습용 글 보기 (송년회 후기)</summary><p id="sample-text">지난 12월 18일, 지점 송년회가 성황리에 마무리되었습니다. 이번 송년회는 단순한 식사 자리를 넘어, 한 해 동안의 성과를 돌아보고 서로의 노고를 격려하는 뜻깊은 시간이었습니다. 특히 각 팀의 한 해 회고 시간을 통해 서로의 업무를 더욱 깊이 이해할 수 있었으며, 이는 팀 간 소통과 협력의 중요성을 다시 한번 깨닫는 계기가 되었습니다. 또한 신입 직원들의 장기자랑은 현장의 분위기를 한층 더 활기차게 만들어 주었습니다. 결론적으로, 이번 송년회는 구성원 모두가 하나 되는 소중한 경험이었다고 할 수 있습니다. 앞으로도 이러한 자리를 통해 더욱 단단한 팀워크를 만들어 나가는 것이 중요할 것입니다.</p></details>
       </li>
       <li>
-        <h3>목소리와 모델 고르기</h3>
-        <p>왼쪽 아래에서 목소리를 고릅니다. 모델은 한국어를 지원하는 다국어 모델로 고르세요. 영어 전용 모델은 한국어를 어색하게 읽습니다.</p>
-      </li>
-      <li>
-        <h3>만들고 내려받기</h3>
-        <p><strong>Generate</strong>를 누르고 들어 본 뒤, 오른쪽 아래 내려받기 버튼으로 MP3 파일을 받습니다.</p>
-      </li>
-      <li>
-        <h3>영상에 붙이기</h3>
-        <p>받은 MP3를 작업 폴더에 넣고 Codex나 Claude에게 이렇게 말하면 HyperFrames 영상에 붙일 수 있습니다.</p>
-        <div class="code code-request"><pre><code>이 폴더의 음성 파일 길이에 맞춰 장면 시간을 맞추고, 영상에 음성을 넣어줘.</code></pre></div>
+        <h4>바뀐 곳 보기</h4>
+        <p>"결론적으로" 같은 말이 빠지고 문장이 짧아집니다. 날짜, 숫자, 있었던 일은 그대로 둡니다.</p>
       </li>
     </ol>
+    <a class="btn btn-primary btn-next" href="#s4">4단계로<i class="ph ph-arrow-down" aria-hidden="true"></i></a>
+  </section>
+
+  <!-- 4단계 -->
+  <section id="s4" class="step wrap" data-step="4" data-label="4 / 4 find-skills" aria-labelledby="s4-title">
+    <p class="step-no">4단계</p>
+    <h2 id="s4-title">find-skills로 더 찾기</h2>
+    <p class="step-lead">스킬 이름은 외우지 않아도 됩니다. 이런 일 해 주는 스킬 없나 싶으면 찾아 달라고 하세요.</p>
+
+    <ol class="todo">
+      <li>
+        <h4>find-skills 설치하기</h4>
+        <div class="req"><p class="req-text">이 GitHub 링크의 스킬을 설치하고, 사용 방법을 알려줘.
+https://github.com/vercel-labs/skills/tree/main/skills/find-skills</p><button class="copy" type="button" data-copy-prev-text>복사</button></div>
+      </li>
+      <li>
+        <h4>하고 싶은 일로 찾기</h4>
+        <p>원하는 일을 넣어 부탁합니다. 설치 수와 만든 곳도 같이 물어보세요.</p>
+        <div class="req"><p class="req-text">설명 영상 만드는 스킬 찾아 줘. 설치 수랑 만든 곳도 알려 줘.</p><button class="copy" type="button" data-copy-prev-text>복사</button></div>
+      </li>
+      <li>
+        <h4>고를 때 볼 것</h4>
+        <p>스킬은 앱스토어 같은 심사 없이 누구나 올릴 수 있습니다.</p>
+        <ul class="look">
+          <li><b>만든 곳이 그 회사인가</b><span>heygen-com이 만든 HyperFrames처럼, 만든 곳 이름이 회사 이름과 같은지 봅니다.</span></li>
+          <li><b>헷갈리면 AI에게 묻기</b><span>"이거 공식 스킬 맞아?"라고 물으면 확인해 줍니다.</span></li>
+        </ul>
+      </li>
+      <li>
+        <h4>골라서 설치하기</h4>
+        <div class="req"><p class="req-text">이걸로 설치해 줘.</p><button class="copy" type="button" data-copy-prev-text>복사</button></div>
+      </li>
+    </ol>
+
+    <div class="done">
+      <i class="ph ph-confetti" aria-hidden="true"></i>
+      <p><strong>여기까지 하면 끝입니다.</strong> 아래는 제가 자주 쓰는 스킬과 막힐 때 볼 내용입니다.</p>
+    </div>
+  </section>
+
+  <!-- 더 보기 -->
+  <section id="more" class="more-skills" data-step="5" data-label="더 둘러보기" aria-labelledby="more-title">
+    <div class="wrap">
+      <h2 id="more-title">영상에 나온 스킬 9개</h2>
+      <p class="step-lead">카드의 <strong>설치 요청 복사</strong>를 눌러 앱에 붙여 넣으면 됩니다.</p>
+      <div class="filters" role="group" aria-label="용도로 거르기" id="filters"></div>
+      <ul class="skill-list" id="skill-list" aria-live="polite"></ul>
+    </div>
+  </section>
+
+  <section id="help" class="help wrap" data-step="5" data-label="막힐 때" aria-labelledby="help-title">
+    <h2 id="help-title">막힐 때</h2>
+    <details class="qa">
+      <summary>설치했다는데 스킬이 안 보여요</summary>
+      <p>앱을 완전히 껐다가 다시 켜 보세요. 그래도 안 되면 "설치한 스킬 목록 보여 줘"라고 물어보면 됩니다.</p>
+    </details>
+    <details class="qa">
+      <summary>스킬 폴더를 직접 넣고 싶어요</summary>
+      <p>GitHub에서 받은 스킬 폴더를 아래 위치에 넣습니다. 폴더 안에 <code>SKILL.md</code> 파일이 있어야 합니다.</p>
+      <dl class="paths">
+        <div><dt>Codex</dt><dd><code>C:\Users\내이름\.codex\skills</code></dd></div>
+        <div><dt>Claude</dt><dd><code>C:\Users\내이름\.claude\skills</code></dd></div>
+      </dl>
+    </details>
+    <details class="qa">
+      <summary>터미널에서 쓰고 싶어요</summary>
+      <p>PowerShell에 붙여 넣으면 설치됩니다.</p>
+      <div class="req req-code"><p class="req-text">powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"</p><button class="copy" type="button" data-copy-prev-text>Codex</button></div>
+      <div class="req req-code"><p class="req-text">irm https://claude.ai/install.ps1 | iex</p><button class="copy" type="button" data-copy-prev-text>Claude</button></div>
+    </details>
+    <details class="qa">
+      <summary>회사 PC에서 써도 되나요</summary>
+      <p>스킬은 남이 만든 지시문입니다. 업무 PC에서는 회사 보안 규정을 먼저 따르고, 고객 정보가 든 파일은 넣지 마세요.</p>
+    </details>
+  </section>
+
+  <section id="voice" class="voice wrap" data-step="5" data-label="음성 만들기" aria-labelledby="voice-title">
+    <h2 id="voice-title">덤: ElevenLabs로 대본 읽히기</h2>
+    <p class="step-lead">글을 넣으면 사람 목소리로 읽어 주는 웹사이트입니다. 스킬이 아니라 설치할 것은 없습니다.</p>
+    <ol class="todo">
+      <li><h4>가입하고 Text to Speech 열기</h4><p>elevenlabs.io에서 가입하고 왼쪽 메뉴의 <strong>Text to Speech</strong>를 누릅니다.</p><a class="btn btn-ghost btn-sm" href="https://elevenlabs.io" target="_blank" rel="noopener">ElevenLabs 열기<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a></li>
+      <li><h4>대본 붙여 넣기</h4><p>숫자와 기호는 "3%"보다 "3퍼센트"처럼 풀어 쓰면 덜 틀리게 읽습니다.</p></li>
+      <li><h4>목소리와 모델 고르기</h4><p>모델은 한국어를 지원하는 다국어 모델로 고릅니다.</p></li>
+      <li><h4>만들고 내려받기</h4><p><strong>Generate</strong>를 누르고 들어 본 뒤 MP3로 받습니다. 같은 설정이어도 만들 때마다 조금씩 다르게 읽습니다.</p></li>
+    </ol>
+    <p class="sub">무료 요금제는 한 달 10,000크레딧(대략 1만 자)이고 상업용 라이선스가 없습니다. 고객용 자료에 쓰려면 유료 요금제와 회사 규정을 확인하세요.</p>
   </section>
 </main>
 
@@ -268,7 +282,7 @@ https://github.com/...</code></pre>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="skills.js?v=20261103a"></script>
-<script src="setup.js?v=20261103a"></script>
+<script src="skills.js?v=20261201a"></script>
+<script src="setup.js?v=20261201a"></script>
 </body>
 </html>
