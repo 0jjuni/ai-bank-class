@@ -62,7 +62,7 @@ code{font-family:var(--mono);font-size:.92em;background:var(--surface-2);padding
 .step{padding-top:48px;padding-bottom:8px}
 .step+.step{border-top:1px solid var(--line);margin-top:40px}
 .step-no{display:inline-block;font-size:14px;font-weight:800;color:#fff;background:var(--accent);padding:3px 12px;border-radius:999px}
-.step h2,.more-skills h2,.help h2,.voice h2{margin-top:12px;font-size:clamp(26px,6.6vw,32px);font-weight:850}
+.step h2,.more-skills h2,.help h2{margin-top:12px;font-size:clamp(26px,6.6vw,32px);font-weight:850}
 .step-lead{margin-top:8px;color:var(--muted)}
 .hint{margin-top:10px;font-size:15px;color:var(--muted)}
 .sub{margin-top:8px;font-size:15px;color:var(--muted)}
@@ -179,7 +179,7 @@ body[data-app] .need-pick{display:none}
 .paths dd{margin:0}
 .paths code{word-break:break-all}
 
-.voice{padding-top:48px;padding-bottom:72px}
+.help{padding-bottom:72px}
 
 /* 스킬 소개 (휴대폰: 아래에서 올라오는 시트) */
 .intro{padding:0;border:0;max-width:640px;width:calc(100% - 32px);max-height:86vh;border-radius:16px;background:var(--surface);color:var(--text);box-shadow:0 30px 60px -20px rgb(0 0 0 / .4)}
