@@ -52,11 +52,6 @@ code{font-family:var(--mono);font-size:.92em;background:var(--surface-2);padding
 .route a:active{transform:scale(.99)}
 .route b{flex:0 0 30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--accent);color:#fff;font-size:15px}
 
-.pc-note{margin-top:20px;display:flex;gap:14px;padding:16px;background:var(--accent-soft);border-radius:var(--radius)}
-.pc-note>i{font-size:26px;flex:0 0 auto;margin-top:2px}
-.pc-note strong{display:block;font-size:16px}
-.pc-note p{font-size:15px;color:var(--muted);margin-top:2px}
-.pc-note .btn{margin-top:10px}
 
 /* 단계 */
 .step{padding-top:48px;padding-bottom:8px}

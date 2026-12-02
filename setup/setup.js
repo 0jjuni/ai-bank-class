@@ -1,6 +1,5 @@
 (function () {
   var STORE_KEY = "ai-bank-class-setup";
-  var PAGE_URL = "https://0jjuni.github.io/ai-bank-class/setup/";
   var saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) {}
   function save() {
@@ -64,16 +63,6 @@
         "요청과 연습용 글을 함께 복사했습니다.");
     } else {
       copyText(btn.previousElementSibling.textContent.trim(), btn);
-    }
-  });
-
-  // PC로 보내기: 휴대폰 공유 창(카톡, 메일 등). 공유가 안 되는 브라우저는 주소 복사
-  var sendBtn = document.getElementById("send-pc");
-  sendBtn.addEventListener("click", function () {
-    if (navigator.share) {
-      navigator.share({ title: "AI 앱에 스킬 붙이기", url: PAGE_URL }).catch(function () {});
-    } else {
-      copyText(PAGE_URL, null, "주소를 복사했습니다. PC로 보내 두세요.");
     }
   });
 
